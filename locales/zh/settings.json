@@ -322,7 +322,7 @@
   "settings.hud.address": "从地址安装",
   "settings.hud.address_hint": "输入 gh:owner/repo 或 https:// 地址",
   "settings.hud.address_form": "请使用 gh:owner/repo、gh:owner/repo@tag 或 https:// 地址。",
-  "settings.hud.address_lan": "纯 http:// 地址必须是家庭网络中的设备，例如 192.168.1.20。",
+  "settings.hud.address_lan": "纯 http:// 地址必须是家庭网络中的设备。",
   "settings.hud.fetching": "正在下载…",
   "settings.hud.fetch_not_found": "该地址没有内容",
   "settings.hud.fetch_unreachable": "无法连接到该地址",
