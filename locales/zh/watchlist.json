@@ -18,7 +18,7 @@
   "watchlist.state.server_offline": "服务器离线",
   "watchlist.empty.list": "你的待看清单为空",
   "watchlist.empty.filtered": "没有符合当前筛选条件的内容",
-  "watchlist.empty.no_token": "此配置文件无法使用待看清单",
+  "watchlist.empty.no_token": "此个人资料无法使用待看清单",
   "watchlist.empty.list_body": "在任何设备上添加到待看清单的内容都会显示在这里。",
   "watchlist.empty.filtered_body": "更改排序与筛选以查看待看清单中的其他内容。",
   "watchlist.empty.unreachable": "无法连接待看清单",

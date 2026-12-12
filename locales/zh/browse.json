@@ -27,12 +27,12 @@
   "browse.detail.unknown": "未知",
   "browse.detail.information": "信息",
   "browse.detail.languages": "语言",
-  "browse.detail.original_audio": "原版音频",
+  "browse.detail.original_audio": "原声",
   "browse.detail.audio": "音频",
   "browse.detail.accessibility": "无障碍",
-  "browse.detail.closed_captions": "隐藏式字幕指以可用语言提供的字幕，并附带相关的非对白信息。",
-  "browse.detail.sdh": "听障字幕（SDH）指以原语言提供的字幕，并附带相关的非对白信息。",
-  "browse.detail.audio_description": "音频描述（AD）指描述屏幕上所发生内容的旁白音轨，为盲人或低视力用户提供情境信息。",
+  "browse.detail.closed_captions": "隐藏式字幕是用可用语言提供的字幕，并补充相关的非对白信息。",
+  "browse.detail.sdh": "听障字幕（SDH）是用原始语言提供的字幕，并补充相关的非对白信息。",
+  "browse.detail.audio_description": "音频描述（AD）指描述屏幕上所发生内容的旁白音轨，帮助盲人或低视力用户了解画面内容。",
   "browse.detail.related": "相关推荐",
   "browse.detail.extras": "花絮",
   "browse.detail.cast": "演员与制作人员",
@@ -142,7 +142,7 @@
     "other": "{count} 个结果"
   },
   "browse.search.items": {
-    "other": "{count} 个项目"
+    "other": "{count} 个条目"
   },
   "browse.search.no_results": "未找到“{query}”的结果",
   "browse.search.join": "{first} 和 {last}",
@@ -267,7 +267,7 @@
   "browse.home.hub.recently_added_videos": "最近添加的视频",
   "browse.home.hub.recently_added_photos": "最近添加的照片",
   "browse.library.hub.recently_added": "最近添加",
-  "browse.collection.items": "项目",
+  "browse.collection.items": "条目",
   "browse.collection.films": "电影",
   "browse.collection.shows": "节目",
   "browse.collection.order.release": "按上映顺序",
@@ -282,17 +282,17 @@
   "browse.detail.minutes_left": "剩余 {minutes} 分钟",
   "browse.server_security.notice": "需要安全更新：请更新 Plex 服务器 {name}。",
   "browse.delete.action": "删除…",
-  "browse.delete.question": "删除此项目？",
-  "browse.delete.leaf": "这将从你的 Plex 服务器删除该项目及其所有文件版本。此操作无法撤销。",
+  "browse.delete.question": "删除此条目？",
+  "browse.delete.leaf": "这将从你的 Plex 服务器删除该条目及其所有文件版本。此操作无法撤销。",
   "browse.delete.season": "这将从你的 Plex 服务器删除本季的所有剧集和文件版本。此操作无法撤销。",
   "browse.delete.show": "这将从你的 Plex 服务器删除此节目的所有季、剧集和文件版本。此操作无法撤销。",
   "browse.delete.working": "正在删除…",
   "browse.delete.wait": "正在等待服务器。关闭此对话框不会取消删除。",
-  "browse.delete.failed": "无法删除此项目",
+  "browse.delete.failed": "无法删除此条目",
   "browse.delete.forbidden": "服务器不允许删除。请确认你已以其所有者身份登录，且已启用媒体删除。",
-  "browse.delete.missing": "此服务器上已不存在该项目。请刷新媒体库。",
+  "browse.delete.missing": "此服务器上已不存在该条目。请刷新媒体库。",
   "browse.delete.uncertain": "服务器未确认删除。请刷新媒体库后再试。",
-  "browse.delete.changed": "你的个人资料或服务器连接已更改。请重新打开项目菜单后再删除。",
+  "browse.delete.changed": "你的个人资料或服务器连接已更改。请重新打开该条目的菜单后再删除。",
   "browse.livetv.channel_count": {
     "other": "{count} 个频道"
   }
