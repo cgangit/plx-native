@@ -238,7 +238,7 @@
   "settings.audio.retry": "重试",
   "settings.audio.retry_detail": "再次尝试账户请求。",
   "settings.audio.sign_in_again": "请重新登录此 Plex 个人资料以编辑其账户偏好。",
-  "settings.playback.save_failed": "无法保存或加载此偏好。请重试。",
+  "settings.playback.save_failed": "无法保存/载入。请重试。",
   "settings.playback.auto": "自动",
   "settings.playback.forced": "强制直接播放（高级）",
   "settings.playback.forced.short": "强制",
